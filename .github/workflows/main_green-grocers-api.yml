@@ -7,6 +7,10 @@ on:
   push:
     branches:
       - 'main'
+    paths:
+      - 'src/GreenGrocersApp.WebApi/**'
+      - 'GreenGrocersApp.slnx'
+      - '.github/workflows/main_green-grocers-api.yml'
   workflow_dispatch:
 
 jobs:
