@@ -1,4 +1,4 @@
-namespace GreenGrocersApp.Domain.Entities;
+namespace GreenGrocersApp.WebApi.Models;
 
 public class CartItem
 {

@@ -11,9 +11,4 @@
         <PackageReference Include="Scalar.AspNetCore" Version="2.18.7" />
     </ItemGroup>
 
-    <ItemGroup>
-      <ProjectReference Include="..\GreenGrocersApp.Application\GreenGrocersApp.Application.csproj" />
-      <ProjectReference Include="..\GreenGrocersApp.Infrastructure\GreenGrocersApp.Infrastructure.csproj" />
-    </ItemGroup>
-
 </Project>
