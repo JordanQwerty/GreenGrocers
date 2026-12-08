@@ -1,4 +1,4 @@
-using GreenGrocersApp.Domain.Entities;
+using GreenGrocersApp.WebApi.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace GreenGrocersApp.WebApi.Controllers;
